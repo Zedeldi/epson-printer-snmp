@@ -94,18 +94,19 @@ To compare, `wicreset` writes the following values for the specified model of pr
 | ET-2500 | EP-808A    |
 | ET-2600 | ET-2550    |
 | ET-2700 | ET-2810    |
-| ET-2750 | L3150      |
-| ET-2756 | L366       |
-| ET-2826 | L455       |
-| ET-4700 | L655       |
-| L3050   | XP-243     |
-| L3060   | XP-247     |
-| L355    | XP-255     |
-| L365    | XP-257     |
-| L386    | XP-323     |
-| WF-7525 | XP-325     |
-| XP-245  | XP-335     |
-| XP-322  | XP-530     |
+| ET-2710 | L3150      |
+| ET-2750 | L366       |
+| ET-2756 | L455       |
+| ET-2826 | L655       |
+| ET-4700 | XP-243     |
+| L3050   | XP-247     |
+| L3060   | XP-255     |
+| L355    | XP-257     |
+| L365    | XP-323     |
+| L386    | XP-325     |
+| WF-7525 | XP-335     |
+| XP-245  | XP-530     |
+| XP-322  |            |
 | XP-332  |            |
 | XP-352  |            |
 | XP-355  |            |
